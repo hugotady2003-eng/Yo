@@ -1017,6 +1017,11 @@
      "moment": "soir",
      "resume": "Une journée passée à observer les boîtiers vitrés, le rétropédalage d'Etsy sur l'IA et les tests de moniteurs en renforçant discrètement Apple.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer la paranoïa de Signal, les failles répétées des agences fédérales et les analyses contradictoires sur Nvidia sans toucher à mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -4150,12 +4155,40 @@
    "emp": "admirer boîtiers envie partout poussière prennent sérieusement ventilateurs vitrés",
    "texte": "Les boîtiers de PC vitrés partout. Sérieusement, qui a envie d'admirer ses ventilateurs qui prennent la poussière ?",
    "angle": "remarque suivie"
+  },
+  {
+   "date": "2026-11-21",
+   "moment": "soir",
+   "emp": "bloque captures comme considère heure mais pendules peur privé radical remet signal",
+   "texte": "Signal qui bloque les captures d'écran par peur de la surveillance IA. On en est là. C'est radical, mais ça remet les pendules à l'heure sur ce qu'on considère comme privé.",
+   "angle": "Sécurité vie privée"
+  },
+  {
+   "date": "2026-11-21",
+   "moment": "soir",
+   "emp": "article aurais avant brillant dernière deux ligne lire marché mieux nvidia parfaitement",
+   "texte": "L'article de TechCrunch sur les \"deux Nvidia\" est brillant. Ça résume parfaitement le schizophrénie du marché. J'aurais dû mieux lire ces signaux avant de vendre ma ligne la semaine dernière.",
+   "angle": "Analyse Nvidia"
+  },
+  {
+   "date": "2026-11-21",
+   "moment": "soir",
+   "emp": "2024 grand hackés oubli réseau suite sécurité usda",
+   "texte": "FBI et USDA hackés à la suite. La sécurité réseau, c'est le grand oubli de 2024.",
+   "angle": "Cyberattaques"
+  },
+  {
+   "date": "2026-11-21",
+   "moment": "soir",
+   "emp": "apple bouger cours depuis faire hier intéresse mais remote siri touché toujours",
+   "texte": "Toujours pas touché à mon Apple depuis hier. Le Siri Remote m'intéresse, mais c'est pas ça qui va faire bouger le cours.",
+   "angle": "Gestion Apple"
   }
  ],
  "compteurs": {
-  "mails": 133,
-  "tweets": 447,
+  "mails": 134,
+  "tweets": 451,
   "jours": 70
  },
- "maj": "2026-11-21 15:51"
+ "maj": "2026-11-21 23:18"
 }
