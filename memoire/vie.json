@@ -1024,6 +1024,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-11-22",
+   "moments": [
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer les déboires du board de Nvidia, les promos sur la Switch et la sécurité quantique de Bitcoin en renforçant un peu Samsung.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4183,12 +4193,40 @@
    "emp": "apple bouger cours depuis faire hier intéresse mais remote siri touché toujours",
    "texte": "Toujours pas touché à mon Apple depuis hier. Le Siri Remote m'intéresse, mais c'est pas ça qui va faire bouger le cours.",
    "angle": "Gestion Apple"
+  },
+  {
+   "date": "2026-11-22",
+   "moment": "soir",
+   "emp": "balles déjà nintendo perd switch temps",
+   "texte": "Switch 2 à -50 balles déjà ? Nintendo ne perd pas de temps.",
+   "angle": "Retail tech"
+  },
+  {
+   "date": "2026-11-22",
+   "moment": "soir",
+   "emp": "avais board face finit gouvernance importe jours nvidia puces puissance quelques rattraper",
+   "texte": "Le board de Nvidia face à une « reckoning » de gouvernance. Je l'avais dit en sortant du titre il y a quelques jours : la structure finit toujours par rattraper la trajectoire, peu importe la puissance des puces.",
+   "angle": "Analyse Nvidia"
+  },
+  {
+   "date": "2026-11-22",
+   "moment": "soir",
+   "emp": "bitcoin bouger encore iota mois nous papier quantique ressort risque toujours tous",
+   "texte": "Encore un papier sur le risque quantique de Bitcoin. On nous le ressort tous les six mois, ça ne veut toujours pas bouger d'un iota.",
+   "angle": "Crypto scepticisme"
+  },
+  {
+   "date": "2026-11-22",
+   "moment": "soir",
+   "emp": "convaincu dernière mais moins prix repris samsung semaine",
+   "texte": "J'ai repris un peu de Samsung. Moins convaincu que la semaine dernière, mais à ce prix-là...",
+   "angle": "Arbitrage portefeuille"
   }
  ],
  "compteurs": {
-  "mails": 134,
-  "tweets": 451,
-  "jours": 70
+  "mails": 135,
+  "tweets": 455,
+  "jours": 71
  },
- "maj": "2026-11-21 23:18"
+ "maj": "2026-11-22 15:47"
 }
