@@ -1032,6 +1032,11 @@
      "moment": "soir",
      "resume": "Une journée passée à observer les déboires du board de Nvidia, les promos sur la Switch et la sécurité quantique de Bitcoin en renforçant un peu Samsung.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer les restrictions sur les puces en Asie, les correctifs Wi-Fi d'Apple et le matériel en promo sans toucher à mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -4221,12 +4226,33 @@
    "emp": "convaincu dernière mais moins prix repris samsung semaine",
    "texte": "J'ai repris un peu de Samsung. Moins convaincu que la semaine dernière, mais à ce prix-là...",
    "angle": "Arbitrage portefeuille"
+  },
+  {
+   "date": "2026-11-22",
+   "moment": "soir",
+   "emp": "allait après asie avais coincer couche crise déjà mardi nvidia pivoté prévenu",
+   "texte": "Trump qui remet une couche sur les puces en Asie après la crise de Nvidia. Sauf que les usines là-bas ont déjà pivoté. J'avais prévenu mardi que ça allait coincer.",
+   "angle": "Réaction actualité géopolitique"
+  },
+  {
+   "date": "2026-11-22",
+   "moment": "soir",
+   "emp": "bonne enfin fois nouvelle pour règle saute",
+   "texte": "iOS 27 règle enfin le Wi-Fi qui saute. Une bonne nouvelle pour une fois.",
+   "angle": "Remarque tech simple"
+  },
+  {
+   "date": "2026-11-22",
+   "moment": "soir",
+   "emp": "balles corsair garde instant jeté mais pour remisé sous tentant truc",
+   "texte": "J'ai jeté un œil au truc de Corsair remisé de 50 balles. Tentant, mais je garde mes sous pour l'instant.",
+   "angle": "Point de vue matériel"
   }
  ],
  "compteurs": {
-  "mails": 135,
-  "tweets": 455,
+  "mails": 136,
+  "tweets": 458,
   "jours": 71
  },
- "maj": "2026-11-22 15:47"
+ "maj": "2026-11-22 23:42"
 }
