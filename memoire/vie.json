@@ -1049,6 +1049,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-11-26",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer les marchés asiatiques verts, la folie autour de Nvidia en Asie et les nouveautés Google sans toucher à mon portefeuille.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4278,12 +4288,40 @@
    "emp": "bureau classique crimes financiers piraté",
    "texte": "Bureau des crimes financiers piraté. Classique.",
    "angle": "Remarque suivie"
+  },
+  {
+   "date": "2026-11-26",
+   "moment": "matin",
+   "emp": "balles caméras google smart walmart",
+   "texte": "Google sur les caméras à 35 balles de Walmart. Smart.",
+   "angle": "réaction produit"
+  },
+  {
+   "date": "2026-11-26",
+   "moment": "matin",
+   "emp": "ambiance asie change dernière matin pendant psychote repique semaine street toujours vert",
+   "texte": "L'Asie repique du vert ce matin pendant que Wall Street psychote toujours sur l'IA. Ça change de l'ambiance de la semaine dernière.",
+   "angle": "actualité marché"
+  },
+  {
+   "date": "2026-11-26",
+   "moment": "matin",
+   "emp": "accueil carrément disais délire fanatiques jensanity mais montrent photos taiwan vendredi virait",
+   "texte": "« Jensanity » à Taiwan. Je disais vendredi que l'accueil virait au délire, mais là les photos montrent carrément des émeutes de fanatiques.",
+   "angle": "valeur suivie"
+  },
+  {
+   "date": "2026-11-26",
+   "moment": "matin",
+   "emp": "après asie bougé compte dernière juste purge regarde respirer rien semaine",
+   "texte": "Rien bougé sur le compte. Je regarde juste l'Asie respirer un peu après la purge de la semaine dernière.",
+   "angle": "gestion portefeuille"
   }
  ],
  "compteurs": {
-  "mails": 137,
-  "tweets": 461,
-  "jours": 72
+  "mails": 138,
+  "tweets": 465,
+  "jours": 73
  },
- "maj": "2026-11-25 02:30"
+ "maj": "2026-11-26 02:05"
 }
