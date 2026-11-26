@@ -1057,6 +1057,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer les marchés asiatiques verts, la folie autour de Nvidia en Asie et les nouveautés Google sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer la note de Nvidia, le refus syndical chez Rockstar et les mouvements du Bitcoin sans toucher à mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -4316,12 +4321,33 @@
    "emp": "après asie bougé compte dernière juste purge regarde respirer rien semaine",
    "texte": "Rien bougé sur le compte. Je regarde juste l'Asie respirer un peu après la purge de la semaine dernière.",
    "angle": "gestion portefeuille"
+  },
+  {
+   "date": "2026-11-26",
+   "moment": "soir",
+   "emp": "agence allait avais baisse clients coincer dernier dépendance finir gros mars notation",
+   "texte": "Nvidia sous surveillance par une agence de notation pour une éventuelle baisse de note. Je l'avais dit en mars dernier, la dépendance aux gros clients allait finir par coincer quelque part.",
+   "angle": "réaction actualité"
+  },
+  {
+   "date": "2026-11-26",
+   "moment": "soir",
+   "emp": "industrie neuf refuse rien rockstar soleil sous syndicalisation équipes",
+   "texte": "Rockstar refuse la syndicalisation de ses équipes sur GTA 6. Rien de neuf sous le soleil de l'industrie.",
+   "angle": "point de vue"
+  },
+  {
+   "date": "2026-11-26",
+   "moment": "soir",
+   "emp": "bitcoin dans machine monde panique pendant pièce remis supply tout verra vieux",
+   "texte": "Le Bitcoin et ses vieux supply qui dorмени pendant que tout le monde panique. J'ai remis une pièce dans la machine. On verra.",
+   "angle": "portefeuille"
   }
  ],
  "compteurs": {
-  "mails": 138,
-  "tweets": 465,
+  "mails": 139,
+  "tweets": 468,
   "jours": 73
  },
- "maj": "2026-11-26 02:05"
+ "maj": "2026-11-26 18:12"
 }
