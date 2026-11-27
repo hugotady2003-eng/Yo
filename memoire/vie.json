@@ -1072,6 +1072,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer les déboires de Monero chez KuCoin, le retour des fonds Binance, le piratage de Backloggd et la plainte sud-coréenne contre Apple sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer la chute du Bitcoin sous les 59k, les blocages d'Amazon contre les agents IA, les nouveautés macOS et une cyberattaque au Royaume-Uni en renforçant discrètement Bitcoin.",
+     "gestes": []
     }
    ]
   }
@@ -4380,12 +4385,40 @@
    "emp": "apple attaque séoul",
    "texte": "Séoul attaque Apple sur la pub",
    "angle": "actualité tech"
+  },
+  {
+   "date": "2026-11-27",
+   "moment": "soir",
+   "emp": "baisse bitcoin bout disais fallait hier pris résultat sortie sous surveiller technos",
+   "texte": "Bitcoin sous les 59k. Je disais hier qu'il fallait surveiller la sortie des technos, voilà le résultat. J'ai pris un bout sur la baisse.",
+   "angle": "geste portefeuille"
+  },
+  {
+   "date": "2026-11-27",
+   "moment": "soir",
+   "emp": "achat agents amazon avance bloque bout couru défendent franchement gras leur mais",
+   "texte": "Amazon qui bloque les agents d'achat IA sur ses pages. Franchement, ils défendent leur bout de gras mais c'était couru d'avance.",
+   "angle": "réaction actu"
+  },
+  {
+   "date": "2026-11-27",
+   "moment": "soir",
+   "emp": "avec débarque installe macos nouveautés trois",
+   "texte": "macOS 27.3 débarque avec trois nouveautés. J'installe.",
+   "angle": "valeur tech"
+  },
+  {
+   "date": "2026-11-27",
+   "moment": "soir",
+   "emp": "arrête britannique dans encore faille jamais ministère",
+   "texte": "Encore une faille dans un ministère britannique. Ça ne s'arrête jamais.",
+   "angle": "veille sécurité"
   }
  ],
  "compteurs": {
-  "mails": 140,
-  "tweets": 472,
+  "mails": 141,
+  "tweets": 476,
   "jours": 74
  },
- "maj": "2026-11-27 02:07"
+ "maj": "2026-11-27 17:53"
 }
