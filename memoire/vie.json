@@ -1064,6 +1064,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-11-27",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer les déboires de Monero chez KuCoin, le retour des fonds Binance, le piratage de Backloggd et la plainte sud-coréenne contre Apple sans toucher à mon portefeuille.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4342,12 +4352,40 @@
    "emp": "bitcoin dans machine monde panique pendant pièce remis supply tout verra vieux",
    "texte": "Le Bitcoin et ses vieux supply qui dorмени pendant que tout le monde panique. J'ai remis une pièce dans la machine. On verra.",
    "angle": "portefeuille"
+  },
+  {
+   "date": "2026-11-27",
+   "moment": "matin",
+   "emp": "backloggd changez hacké mots passe",
+   "texte": "Backloggd hacké. Changez vos mots de passe.",
+   "angle": "sécurité et urgence"
+  },
+  {
+   "date": "2026-11-27",
+   "moment": "matin",
+   "emp": "aimerais binance braquage chez conformité dans leur mais matin milliards pour propre",
+   "texte": "Quatre semaines pour solder le braquage de 6,3 milliards chez Binance. C'est propre, mais j'aimerais pas être dans les tuyaux de leur conformité ce matin.",
+   "angle": "réaction crypto"
+  },
+  {
+   "date": "2026-11-27",
+   "moment": "matin",
+   "emp": "broyer comme dernier disais finirait finit kucoin lâche monero privacy réglementaire tenaille",
+   "texte": "La tenaille réglementaire sur la privacy finit par broyer KuCoin qui lâche Monero. Je disais l'an dernier que ça finirait comme ça",
+   "angle": "suivi long terme"
+  },
+  {
+   "date": "2026-11-27",
+   "moment": "matin",
+   "emp": "apple attaque séoul",
+   "texte": "Séoul attaque Apple sur la pub",
+   "angle": "actualité tech"
   }
  ],
  "compteurs": {
-  "mails": 139,
-  "tweets": 468,
-  "jours": 73
+  "mails": 140,
+  "tweets": 472,
+  "jours": 74
  },
- "maj": "2026-11-26 18:12"
+ "maj": "2026-11-27 02:07"
 }
