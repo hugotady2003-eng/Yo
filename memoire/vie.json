@@ -1079,6 +1079,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer les promos Black Friday sur les casques, les PC portables et les aspirateurs robots sans toucher à mon portefeuille.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4413,12 +4423,33 @@
    "emp": "arrête britannique dans encore faille jamais ministère",
    "texte": "Encore une faille dans un ministère britannique. Ça ne s'arrête jamais.",
    "angle": "veille sécurité"
+  },
+  {
+   "date": "2026-11-28",
+   "moment": "matin",
+   "emp": "1000xm4c casque dollars déjà franchement mais tentant tient vieux",
+   "texte": "Les 1000XM4C à 198 dollars. Franchement tentant, mais j'ai déjà mon vieux casque qui tient bon.",
+   "angle": "réaction actualité"
+  },
+  {
+   "date": "2026-11-28",
+   "moment": "matin",
+   "emp": "avec b390 baisse balles carte lenovo vite",
+   "texte": "Lenovo LOQ avec la carte Arc B390 à 799 balles. Ça baisse vite.",
+   "angle": "point de vue valeur"
+  },
+  {
+   "date": "2026-11-28",
+   "moment": "matin",
+   "emp": "aspirateurs craquer finir regarde robots vais",
+   "texte": "Je regarde les aspirateurs robots à -50 %. Je vais finir par craquer.",
+   "angle": "geste portefeuille"
   }
  ],
  "compteurs": {
-  "mails": 141,
-  "tweets": 476,
-  "jours": 74
+  "mails": 142,
+  "tweets": 479,
+  "jours": 75
  },
- "maj": "2026-11-27 17:53"
+ "maj": "2026-11-28 01:39"
 }
