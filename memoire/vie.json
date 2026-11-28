@@ -1092,6 +1092,11 @@
      "moment": "soir",
      "resume": "Une journée passée à observer les racks Blackwell en Chine, les promos high-tech et les alertes de Telegram sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer les promos Black Friday de l'Acer Swift Air, les usages militaires de Starlink et les nouveautés d'Android Auto sans toucher à mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -4470,12 +4475,40 @@
    "emp": "anciennes fait flouter prévient telegram utilisateurs versions",
    "texte": "Telegram qui prévient les utilisateurs iOS sur les anciennes versions. Fait un peu flouter.",
    "angle": "sécurité"
+  },
+  {
+   "date": "2026-11-28",
+   "moment": "soir",
+   "emp": "acer bureau dans dollars face fait franchement macbook machine prix réfléchir swift",
+   "texte": "Acer Swift Air 14 à 419,99 dollars. Franchement, à ce prix-là face au MacBook Neo, ça fait réfléchir sur ce qu'on met dans une machine de bureau. 💻",
+   "angle": "prix matériel"
+  },
+  {
+   "date": "2026-11-28",
+   "moment": "soir",
+   "emp": "cadre civil disais dépasse iran jours largement quelques repensais starlink starshield utilisé",
+   "texte": "Starlink utilisé par l'Iran. Je repensais à ce que je disais sur Starshield il y a quelques jours. Ça dépasse largement le cadre civil.",
+   "angle": "actualité géopolitique"
+  },
+  {
+   "date": "2026-11-28",
+   "moment": "soir",
+   "emp": "acheté anker promo rien",
+   "texte": "Anker à -25W en promo. J'ai rien acheté.",
+   "angle": "geste neutre"
+  },
+  {
+   "date": "2026-11-28",
+   "moment": "soir",
+   "emp": "alertes android auto enfin intègre radars",
+   "texte": "Android Auto qui intègre les alertes de radars. Enfin.",
+   "angle": "technologie pratique"
   }
  ],
  "compteurs": {
-  "mails": 143,
-  "tweets": 482,
+  "mails": 144,
+  "tweets": 486,
   "jours": 75
  },
- "maj": "2026-11-28 16:44"
+ "maj": "2026-11-28 23:55"
 }
