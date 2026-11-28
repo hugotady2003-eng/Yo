@@ -1087,6 +1087,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer les promos Black Friday sur les casques, les PC portables et les aspirateurs robots sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer les racks Blackwell en Chine, les promos high-tech et les alertes de Telegram sans toucher à mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -4444,12 +4449,33 @@
    "emp": "aspirateurs craquer finir regarde robots vais",
    "texte": "Je regarde les aspirateurs robots à -50 %. Je vais finir par craquer.",
    "angle": "geste portefeuille"
+  },
+  {
+   "date": "2026-11-28",
+   "moment": "soir",
+   "emp": "arrêtait avec blackwell censure centre chine dans disais données hier interdits millions",
+   "texte": "Des racks Blackwell interdits qui réapparaissent dans un centre de données en Chine avec un prêt de 14 millions. Je disais hier que la censure n'arrêtait rien, on y est.",
+   "angle": "actualité puces"
+  },
+  {
+   "date": "2026-11-28",
+   "moment": "soir",
+   "emp": "balles caméra clés franchement kodak mini porte tentant vend",
+   "texte": "Kodak vend sa mini caméra porte-clés à 30 balles. Franchement tentant.",
+   "angle": "gadget"
+  },
+  {
+   "date": "2026-11-28",
+   "moment": "soir",
+   "emp": "anciennes fait flouter prévient telegram utilisateurs versions",
+   "texte": "Telegram qui prévient les utilisateurs iOS sur les anciennes versions. Fait un peu flouter.",
+   "angle": "sécurité"
   }
  ],
  "compteurs": {
-  "mails": 142,
-  "tweets": 479,
+  "mails": 143,
+  "tweets": 482,
   "jours": 75
  },
- "maj": "2026-11-28 01:39"
+ "maj": "2026-11-28 16:44"
 }
