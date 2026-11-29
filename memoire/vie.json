@@ -1099,6 +1099,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "moments": [
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer les fermetures de startups indiennes, les cartes bancaires lumineuses et les soldes high-tech sans toucher à mon portefeuille.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4503,12 +4513,40 @@
    "emp": "alertes android auto enfin intègre radars",
    "texte": "Android Auto qui intègre les alertes de radars. Enfin.",
    "angle": "technologie pratique"
+  },
+  {
+   "date": "2026-11-29",
+   "moment": "soir",
+   "emp": "agentique avais celle dans depuis début déjà ferme indien logicielles mais mauvais",
+   "texte": "Rocket ferme déjà. Ça va vite dans l'agentique indien. Je me plante souvent sur les pépites logicielles, mais celle-là, j'avais un mauvais pressentiment depuis le début.",
+   "angle": "réaction actualité"
+  },
+  {
+   "date": "2026-11-29",
+   "moment": "soir",
+   "emp": "arrête avec bancaires cartes inutile progrès",
+   "texte": "Des cartes bancaires avec des LED. On n'arrête pas le progrès inutile.",
+   "angle": "remarque cynique"
+  },
+  {
+   "date": "2026-11-29",
+   "moment": "soir",
+   "emp": "bécane changer encore macbook mais partout promos repousser tente vais",
+   "texte": "Encore des promos sur les MacBook partout. Ça me tente de changer ma bécane, mais je vais encore repousser.",
+   "angle": "valeur et usage"
+  },
+  {
+   "date": "2026-11-29",
+   "moment": "soir",
+   "emp": "aujourd fait juste passer regardé rien soldes",
+   "texte": "Rien fait aujourd'hui. Juste regardé les soldes passer.",
+   "angle": "portefeuille vide"
   }
  ],
  "compteurs": {
-  "mails": 144,
-  "tweets": 486,
-  "jours": 75
+  "mails": 145,
+  "tweets": 490,
+  "jours": 76
  },
- "maj": "2026-11-28 23:55"
+ "maj": "2026-11-29 16:46"
 }
