@@ -1109,6 +1109,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer les marchés de Hong Kong dans le rouge, les rumeurs sur Anthropic et les éternels guides d'achat sans toucher à mon portefeuille.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4541,12 +4551,33 @@
    "emp": "aujourd fait juste passer regardé rien soldes",
    "texte": "Rien fait aujourd'hui. Juste regardé les soldes passer.",
    "angle": "portefeuille vide"
+  },
+  {
+   "date": "2026-11-30",
+   "moment": "matin",
+   "emp": "dans dossiers fait finiraient gros hong kong lâcher mois monte personne rouge",
+   "texte": "Hong Kong dans le rouge vif. Ça fait des mois que je dis que ces gros dossiers finiraient par lâcher. Personne n'écoute tant que le soufflé monte.",
+   "angle": "Réaction actualité"
+  },
+  {
+   "date": "2026-11-30",
+   "moment": "matin",
+   "emp": "anthropic avancées comme fausses leurs moitié prétendues rumeurs sont",
+   "texte": "Anthropic et leurs prétendues avancées. La moitié des rumeurs sont fausses, comme d'hab.",
+   "angle": "Point de vue valeur"
+  },
+  {
+   "date": "2026-11-30",
+   "moment": "matin",
+   "emp": "articles cartes encore frôle indécence microsd pour switch",
+   "texte": "Encore des articles sur les cartes microSD pour la Switch 2. On frôle l'indécence.",
+   "angle": "Remarque suivie"
   }
  ],
  "compteurs": {
-  "mails": 145,
-  "tweets": 490,
-  "jours": 76
+  "mails": 146,
+  "tweets": 493,
+  "jours": 77
  },
- "maj": "2026-11-29 16:46"
+ "maj": "2026-11-30 00:17"
 }
