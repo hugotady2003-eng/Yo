@@ -1117,6 +1117,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer les marchés de Hong Kong dans le rouge, les rumeurs sur Anthropic et les éternels guides d'achat sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "J'ai suivi la montée d'Anthropic, les failles de sécurité dans la santé et les incertitudes autour de Nvidia tout en me laissant tenter par une ligne sur Anthropic.",
+     "gestes": []
     }
    ]
   }
@@ -4572,12 +4577,40 @@
    "emp": "articles cartes encore frôle indécence microsd pour switch",
    "texte": "Encore des articles sur les cartes microSD pour la Switch 2. On frôle l'indécence.",
    "angle": "Remarque suivie"
+  },
+  {
+   "date": "2026-11-30",
+   "moment": "soir",
+   "emp": "amodei anthropic balles bien demande grimpe jolie moment même parts pirouette pour",
+   "texte": "100 balles pour Anthropic. Amodei demande de réguler au moment même où il grimpe, jolie pirouette. J'ai pris 5 parts à 102.10, on verra bien.",
+   "angle": "action portefeuille"
+  },
+  {
+   "date": "2026-11-30",
+   "moment": "soir",
+   "emp": "incident licorne mois même personne pour quelques regarde santé sécurité troisième",
+   "texte": "Troisième incident de sécurité pour la même licorne santé en quelques mois. Personne ne regarde.",
+   "angle": "observation marché"
+  },
+  {
+   "date": "2026-11-30",
+   "moment": "soir",
+   "emp": "cherche congrès encore nvidia puces égaré",
+   "texte": "Le Congrès cherche encore qui a égaré les puces Nvidia.",
+   "angle": "actualité tech"
+  },
+  {
+   "date": "2026-11-30",
+   "moment": "soir",
+   "emp": "macbook soldé tentant",
+   "texte": "MacBook M5 soldé. Tentant.",
+   "angle": "consommation perso"
   }
  ],
  "compteurs": {
-  "mails": 146,
-  "tweets": 493,
+  "mails": 147,
+  "tweets": 497,
   "jours": 77
  },
- "maj": "2026-11-30 00:17"
+ "maj": "2026-11-30 20:38"
 }
