@@ -1124,6 +1124,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer le retour du Bitcoin au-dessus des 60k, les puces maison de Xpeng et les défaillances technologiques domestiques en vendant une partie de ma position Bitcoin.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4605,12 +4615,33 @@
    "emp": "macbook soldé tentant",
    "texte": "MacBook M5 soldé. Tentant.",
    "angle": "consommation perso"
+  },
+  {
+   "date": "2026-12-01",
+   "moment": "matin",
+   "emp": "allège anthropic après autour bien bitcoin cryptos disais exagérée histoire largement mercredi",
+   "texte": "Bitcoin repasse les 60k. Je me disais bien que l'histoire autour d'Anthropic était largement exagérée. J'allège mes positions sur les cryptos pour sécuriser un peu après le renforcement de mercredi.",
+   "angle": "Réaction marché"
+  },
+  {
+   "date": "2026-12-01",
+   "moment": "matin",
+   "emp": "ambitieux difficulté fait hardware intégrer long mais marges mentir pour propres puces",
+   "texte": "Xpeng qui fait ses propres puces pour ses voitures. On ne va pas se mentir, c'est ambitieux, mais quand on voit la difficulté à intégrer le hardware et le software, je reste sceptique sur les marges à long terme.",
+   "angle": "Analyse valeur"
+  },
+  {
+   "date": "2026-12-01",
+   "moment": "matin",
+   "emp": "contre domotique eight matelas matin panne retourne sleep super",
+   "texte": "La panne sur les matelas Eight Sleep. Super la domotique qui se retourne contre toi le matin.",
+   "angle": "Tech au quotidien"
   }
  ],
  "compteurs": {
-  "mails": 147,
-  "tweets": 497,
-  "jours": 77
+  "mails": 148,
+  "tweets": 500,
+  "jours": 78
  },
- "maj": "2026-11-30 20:38"
+ "maj": "2026-12-01 08:52"
 }
