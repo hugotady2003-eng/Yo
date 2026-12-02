@@ -1134,6 +1134,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer les assignations du DOJ contre Nvidia, les hommages à Warren Buffett et l'arrivée d'Amazon dans l'IA en vendant une partie de ma position Nvidia.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4636,12 +4646,40 @@
    "emp": "contre domotique eight matelas matin panne retourne sleep super",
    "texte": "La panne sur les matelas Eight Sleep. Super la domotique qui se retourne contre toi le matin.",
    "angle": "Tech au quotidien"
+  },
+  {
+   "date": "2026-12-02",
+   "moment": "matin",
+   "emp": "assignations autour avais congrès contrebande couper devant enquêter expliquer fini hier huang",
+   "texte": "Le DOJ qui sort les assignations pour enquêter sur la contrebande de puces, pendant que Jensen Huang va s'expliquer devant le Congrès. J'avais dit hier que ça sentait mauvais autour d'eux, j'ai fini par couper ma petite ligne Nvidia ce matin.",
+   "angle": "réaction actualité"
+  },
+  {
+   "date": "2026-12-02",
+   "moment": "matin",
+   "emp": "amazon après avec demande débarque débarquer ergo modèles monde ouverts prévenir rien",
+   "texte": "Amazon débarque sur les modèles ouverts avec Ergo. Sauf que débarquer après tout le monde sans prévenir, je demande à voir. Je touche à rien.",
+   "angle": "point de vue valeur"
+  },
+  {
+   "date": "2026-12-02",
+   "moment": "matin",
+   "emp": "bourse dans hong kong vert",
+   "texte": "Bourse de Hong Kong dans le vert.",
+   "angle": "marchés"
+  },
+  {
+   "date": "2026-12-02",
+   "moment": "matin",
+   "emp": "affichent beau bien buffett convocations cook hommage mais mène papier portefeuille pour",
+   "texte": "Tim Cook qui rend hommage à Warren Buffett, c'est beau sur le papier, mais mes écrans affichent surtout les convocations du Sénat. On verra bien où ça mène pour mon portefeuille d'ici ce soir.",
+   "angle": "suivi long terme"
   }
  ],
  "compteurs": {
-  "mails": 148,
-  "tweets": 500,
-  "jours": 78
+  "mails": 149,
+  "tweets": 504,
+  "jours": 79
  },
- "maj": "2026-12-01 08:52"
+ "maj": "2026-12-02 04:19"
 }
