@@ -1142,6 +1142,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer les assignations du DOJ contre Nvidia, les hommages à Warren Buffett et l'arrivée d'Amazon dans l'IA en vendant une partie de ma position Nvidia.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer les aveux de Huang à Washington, la baisse des prix d'OpenAI et les promos sur les MacBook Pro en vendant ma ligne Anthropic.",
+     "gestes": []
     }
    ]
   }
@@ -4674,12 +4679,40 @@
    "emp": "affichent beau bien buffett convocations cook hommage mais mène papier portefeuille pour",
    "texte": "Tim Cook qui rend hommage à Warren Buffett, c'est beau sur le papier, mais mes écrans affichent surtout les convocations du Sénat. On verra bien où ça mène pour mon portefeuille d'ici ce soir.",
    "angle": "suivi long terme"
+  },
+  {
+   "date": "2026-12-02",
+   "moment": "soir",
+   "emp": "asiatiques avais avoué centers chine dans data débarquer foutus huang jensen novembre",
+   "texte": "Jensen Huang a avoué pour les puces en Chine. Évidemment. Je l'avais dit fin novembre en voyant débarquer ces foutus racks dans les data centers asiatiques. Personne ne voulait m'écouter à l'époque",
+   "angle": "actualite"
+  },
+  {
+   "date": "2026-12-02",
+   "moment": "soir",
+   "emp": "1000 amazon macbook tentant",
+   "texte": "Le MacBook Pro à -1000 sur Amazon. Tentant",
+   "angle": "valeur"
+  },
+  {
+   "date": "2026-12-02",
+   "moment": "soir",
+   "emp": "anthropic baisse dollars dots entre mouvements sens soldé tourner vent",
+   "texte": "J'ai soldé Anthropic. Entre la baisse de 80 dollars sur Dots et les mouvements AWS, je sens le vent tourner",
+   "angle": "portefeuille"
+  },
+  {
+   "date": "2026-12-02",
+   "moment": "soir",
+   "emp": "après audition baissent futures washington",
+   "texte": "Les futures US qui baissent après l'audition de Washington",
+   "angle": "observation"
   }
  ],
  "compteurs": {
-  "mails": 149,
-  "tweets": 504,
+  "mails": 150,
+  "tweets": 508,
   "jours": 79
  },
- "maj": "2026-12-02 04:19"
+ "maj": "2026-12-02 15:35"
 }
