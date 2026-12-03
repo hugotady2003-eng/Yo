@@ -1157,6 +1157,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer les ventes de bitcoin par Japan's Next Technology, la valorisation de Vinted et les alertes sur le chiffrement sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer les plaintes contre Microsoft, les auditions de Huang et la bascule vers la cybersécurité sans toucher à mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -4745,12 +4750,33 @@
    "emp": "encore heureux jpmorgan parle volatilité",
    "texte": "JPMorgan parle de volatilité. Encore heureux.",
    "angle": "remarque marché"
+  },
+  {
+   "date": "2026-12-03",
+   "moment": "soir",
+   "emp": "aigus arriver attaquent autre avais bruit centers centres commence data données facture",
+   "texte": "Des familles qui attaquent Microsoft en justice pour le bruit incessant des data centers et les sifflements aigus. Je l'avais dit en plaisantant l'autre jour, mais la facture sociale des centres de données commence vraiment à arriver.",
+   "angle": "réaction actualité"
+  },
+  {
+   "date": "2026-12-03",
+   "moment": "soir",
+   "emp": "arrête audition avec encore houleuse huang jamais parlementaires pour",
+   "texte": "Encore une audition houleuse pour Huang avec les parlementaires. Ça ne s'arrête jamais.",
+   "angle": "valeur suivie"
+  },
+  {
+   "date": "2026-12-03",
+   "moment": "soir",
+   "emp": "actions crypto cybersécurité logique monte pendant prennent",
+   "texte": "Les actions crypto prennent l'eau pendant que la cybersécurité monte. Logique.",
+   "angle": "observation marché"
   }
  ],
  "compteurs": {
-  "mails": 151,
-  "tweets": 512,
+  "mails": 152,
+  "tweets": 515,
   "jours": 80
  },
- "maj": "2026-12-03 09:00"
+ "maj": "2026-12-03 20:01"
 }
