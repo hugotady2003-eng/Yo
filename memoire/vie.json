@@ -1149,6 +1149,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer les ventes de bitcoin par Japan's Next Technology, la valorisation de Vinted et les alertes sur le chiffrement sans toucher à mon portefeuille.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4707,12 +4717,40 @@
    "emp": "après audition baissent futures washington",
    "texte": "Les futures US qui baissent après l'audition de Washington",
    "angle": "observation"
+  },
+  {
+   "date": "2026-12-03",
+   "moment": "matin",
+   "emp": "1300 avais bascule bitcoin cash coût côté financer hier japan liquide next",
+   "texte": "Japan's Next Technology qui liquide 1300 bitcoin pour financer ses serveurs IA. Je l'avais dit hier, la bascule a un coût. J'ai remis un peu de cash de côté, on verra la suite.",
+   "angle": "actualité Bitcoin"
+  },
+  {
+   "date": "2026-12-03",
+   "moment": "matin",
+   "emp": "absurde devient milliards pour vinted",
+   "texte": "16 milliards pour Vinted. Ça devient absurde.",
+   "angle": "valeur tech"
+  },
+  {
+   "date": "2026-12-03",
+   "moment": "matin",
+   "emp": "américain chiffrement commence forcément gouvernement paniquer",
+   "texte": "Le gouvernement américain qui commence à paniquer sur l'I.A. et le chiffrement. Forcément.",
+   "angle": "point de vue"
+  },
+  {
+   "date": "2026-12-03",
+   "moment": "matin",
+   "emp": "encore heureux jpmorgan parle volatilité",
+   "texte": "JPMorgan parle de volatilité. Encore heureux.",
+   "angle": "remarque marché"
   }
  ],
  "compteurs": {
-  "mails": 150,
-  "tweets": 508,
-  "jours": 79
+  "mails": 151,
+  "tweets": 512,
+  "jours": 80
  },
- "maj": "2026-12-02 15:35"
+ "maj": "2026-12-03 09:00"
 }
