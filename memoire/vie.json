@@ -1164,6 +1164,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "moments": [
+    {
+     "moment": "soir",
+     "resume": "Une journée rythmée par la rechute du bitcoin sous les 50k, les frayeurs de Wall Street sur l'IA et un timide retour à l'achat sur mes cryptos.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4771,12 +4781,40 @@
    "emp": "actions crypto cybersécurité logique monte pendant prennent",
    "texte": "Les actions crypto prennent l'eau pendant que la cybersécurité monte. Logique.",
    "angle": "observation marché"
+  },
+  {
+   "date": "2026-12-04",
+   "moment": "soir",
+   "emp": "encore pixel tentant watch",
+   "texte": "Pixel Watch 5 encore à -30%. Tentant.",
+   "angle": "Bon plan"
+  },
+  {
+   "date": "2026-12-04",
+   "moment": "soir",
+   "emp": "devient encore fatigant street tousse wall",
+   "texte": "Encore Wall Street qui tousse sur l'IA. Ça devient fatigant à la fin.",
+   "angle": " Humeur marché"
+  },
+  {
+   "date": "2026-12-04",
+   "moment": "soir",
+   "emp": "2027 décision ethereum horizon mais miser pour quantique repousse sage sécurité tout",
+   "texte": "Ethereum repousse son upgrade 2027 pour tout miser sur la sécurité quantique. Sage décision, mais l'horizon s'éloigne.",
+   "angle": "Actu crypto"
+  },
+  {
+   "date": "2026-12-04",
+   "moment": "soir",
+   "emp": "après avais billet bitcoin capitulation cette dessus monstrueuse petit pris profits remets",
+   "texte": "Bitcoin à 50k après cette capitulation monstrueuse. J'avais pris mes profits à 60, je remets un petit billet dessus",
+   "angle": "Portefeuille"
   }
  ],
  "compteurs": {
-  "mails": 152,
-  "tweets": 515,
-  "jours": 80
+  "mails": 153,
+  "tweets": 519,
+  "jours": 81
  },
- "maj": "2026-12-03 20:01"
+ "maj": "2026-12-04 16:13"
 }
