@@ -1182,6 +1182,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer les déboires financiers de Nvidia, les soucis de Trump Media et les nouvelles conditions abusives de Chamberlain sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer la chute du bitcoin sous les 41k, les soldes sur les PC portables et le retro-coding en remettant un peu de crypto dans mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -4840,12 +4845,40 @@
    "emp": "application chamberlain données désinstaller entraîner hors leur licence modèles permanente pour question",
    "texte": "Chamberlain qui se réserve une licence permanente sur nos données pour entraîner ses modèles. Je vais désinstaller leur application, c'est hors de question.",
    "angle": "Remarque suivie"
+  },
+  {
+   "date": "2026-12-05",
+   "moment": "soir",
+   "emp": "bitcoin cause chiffrement deux disais divisé dollars exactement fait jours mais mois",
+   "texte": "Bitcoin sous les 41 000 dollars. Divisé par deux en un mois à cause de la panique sur le chiffrement. J'en reprends un peu. Ça fait mal, mais c'est exactement ce que je disais de surveiller il y a deux jours. 📉",
+   "angle": "gestes portefeuille"
+  },
+  {
+   "date": "2026-12-05",
+   "moment": "soir",
+   "emp": "5070 avec best chez dollars garde hyperx mais omen réduction sous tentant",
+   "texte": "890 dollars de réduction sur le HP HyperX Omen avec la RTX 5070 chez Best Buy. Tentant, mais je garde mes sous.",
+   "angle": "actualité high-tech"
+  },
+  {
+   "date": "2026-12-05",
+   "moment": "soir",
+   "emp": "avance comment entraîner montre odyssey robot",
+   "texte": "Odyssey qui montre comment entraîner un robot. On avance.",
+   "angle": "veille techno"
+  },
+  {
+   "date": "2026-12-05",
+   "moment": "soir",
+   "emp": "avec démons modernes pilotes relancés reviennent vieux windows",
+   "texte": "DOS et Windows 3.1 relancés avec des pilotes modernes. Les vieux démons reviennent.",
+   "angle": "anecdote rétro"
   }
  ],
  "compteurs": {
-  "mails": 154,
-  "tweets": 522,
+  "mails": 155,
+  "tweets": 526,
   "jours": 82
  },
- "maj": "2026-12-05 01:03"
+ "maj": "2026-12-05 16:51"
 }
