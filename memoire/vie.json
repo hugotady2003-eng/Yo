@@ -1174,6 +1174,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer les déboires financiers de Nvidia, les soucis de Trump Media et les nouvelles conditions abusives de Chamberlain sans toucher à mon portefeuille.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4809,12 +4819,33 @@
    "emp": "après avais billet bitcoin capitulation cette dessus monstrueuse petit pris profits remets",
    "texte": "Bitcoin à 50k après cette capitulation monstrueuse. J'avais pris mes profits à 60, je remets un petit billet dessus",
    "angle": "Portefeuille"
+  },
+  {
+   "date": "2026-12-05",
+   "moment": "matin",
+   "emp": "avais contrôles cumule dans faiblesses financiers heureusement lâché mardi matérielles nvidia partie",
+   "texte": "Nvidia qui cumule le rapport trimestriel en retard et les faiblesses matérielles dans les contrôles financiers. J'avais lâché une partie de mes parts mardi, heureusement.",
+   "angle": "Réaction actualité"
+  },
+  {
+   "date": "2026-12-05",
+   "moment": "matin",
+   "emp": "avec bitcoin dans media prêt sent tourmente tout trump très",
+   "texte": "Trump Media dans la tourmente avec ce prêt sur le bitcoin. Ça ne sent pas très bon tout ça.",
+   "angle": "Point de vue valeur"
+  },
+  {
+   "date": "2026-12-05",
+   "moment": "matin",
+   "emp": "application chamberlain données désinstaller entraîner hors leur licence modèles permanente pour question",
+   "texte": "Chamberlain qui se réserve une licence permanente sur nos données pour entraîner ses modèles. Je vais désinstaller leur application, c'est hors de question.",
+   "angle": "Remarque suivie"
   }
  ],
  "compteurs": {
-  "mails": 153,
-  "tweets": 519,
-  "jours": 81
+  "mails": 154,
+  "tweets": 522,
+  "jours": 82
  },
- "maj": "2026-12-04 16:13"
+ "maj": "2026-12-05 01:03"
 }
