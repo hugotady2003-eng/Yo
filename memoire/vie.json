@@ -1189,6 +1189,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer les retards de Nvidia, les polémiques autour de Palantir et les éternels conseils tech en réduisant un peu ma ligne Nvidia.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4873,12 +4883,40 @@
    "emp": "avec démons modernes pilotes relancés reviennent vieux windows",
    "texte": "DOS et Windows 3.1 relancés avec des pilotes modernes. Les vieux démons reviennent.",
    "angle": "anecdote rétro"
+  },
+  {
+   "date": "2026-12-06",
+   "moment": "matin",
+   "emp": "2026 autant dans overclocker pisser violon",
+   "texte": "Overclocker son GPU en 2026. Autant pisser dans un violon.",
+   "angle": "avis tranché"
+  },
+  {
+   "date": "2026-12-06",
+   "moment": "matin",
+   "emp": "alléger ambiance auditions avais dernière entre lundi moins nouveau nvidia plaît préféré",
+   "texte": "Nouveau retard sur le 10-Q de Nvidia. Entre ça et les auditions de la semaine dernière, j'ai préféré alléger. Je l'avais dit lundi, l'ambiance me plaît de moins en moins",
+   "angle": "gestion portefeuille"
+  },
+  {
+   "date": "2026-12-06",
+   "moment": "matin",
+   "emp": "année brooklyn découvrent flamme font fête gens palantir pour prend retour savoureux",
+   "texte": "Palantir se prend un retour de flamme pour une fête de fin d'année à Brooklyn. Les gens découvrent visiblement ce qu'ils font pour vivre, c'est savoureux",
+   "angle": "actualité tech"
+  },
+  {
+   "date": "2026-12-06",
+   "moment": "matin",
+   "emp": "accident article désactiver encore pour siri",
+   "texte": "Encore un article pour désactiver Siri par accident",
+   "angle": "observation sèche"
   }
  ],
  "compteurs": {
-  "mails": 155,
-  "tweets": 526,
-  "jours": 82
+  "mails": 156,
+  "tweets": 530,
+  "jours": 83
  },
- "maj": "2026-12-05 16:51"
+ "maj": "2026-12-06 00:24"
 }
