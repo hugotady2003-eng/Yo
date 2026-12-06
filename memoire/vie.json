@@ -1197,6 +1197,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer les retards de Nvidia, les polémiques autour de Palantir et les éternels conseils tech en réduisant un peu ma ligne Nvidia.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer les projets d'agents IA d'Apple, les promos sur les AirPods et les aberrations de commandes de drones au Pentagone sans toucher à mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -4911,12 +4916,26 @@
    "emp": "accident article désactiver encore pour siri",
    "texte": "Encore un article pour désactiver Siri par accident",
    "angle": "observation sèche"
+  },
+  {
+   "date": "2026-12-06",
+   "moment": "soir",
+   "emp": "agents apple application bascule cherchant cuir disais discute dédiée faux hier logicielle",
+   "texte": "Apple qui discute d'une application dédiée pour les agents IA sur l'App Store tout en cherchant à remplacer le TechWoven par un faux cuir. Je disais hier qu'ils patinaient sur les matériaux, mais la vraie bascule est logicielle.",
+   "angle": "Réaction actualité"
+  },
+  {
+   "date": "2026-12-06",
+   "moment": "soir",
+   "emp": "américaine base commande drones ennuie interdiction jamais malgré militaire pentagone",
+   "texte": "Une base militaire américaine qui commande des drones DJI malgré l'interdiction du Pentagone. On ne s'ennuie jamais.",
+   "angle": "Remarque suivie"
   }
  ],
  "compteurs": {
-  "mails": 156,
-  "tweets": 530,
+  "mails": 157,
+  "tweets": 532,
   "jours": 83
  },
- "maj": "2026-12-06 00:24"
+ "maj": "2026-12-06 16:52"
 }
