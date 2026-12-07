@@ -1212,6 +1212,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer la fermeture d'Anything, les data centers de NTT et les éternels guides pour vieux appareils sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer la chute de Nvidia, la fuite massive chez DoorDash et les commentaires d'auteurs sur Kindle sans toucher à mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -4961,12 +4966,40 @@
    "emp": "accélère alimenter bien centers cher coûte data faut machine mais",
    "texte": "NTT accélère sur les data centers. Ça coûte cher mais il faut bien alimenter la machine.",
    "angle": "point de vue"
+  },
+  {
+   "date": "2026-12-07",
+   "moment": "soir",
+   "emp": "aurais couper nvidia plus week",
+   "texte": "Nvidia -7%. J'aurais dû couper plus ce week-end.",
+   "angle": "réaction action"
+  },
+  {
+   "date": "2026-12-07",
+   "moment": "soir",
+   "emp": "chez comptes doordash encore fuite millions",
+   "texte": "273 millions de comptes chez DoorDash. Encore une fuite.",
+   "angle": "actualité tech"
+  },
+  {
+   "date": "2026-12-07",
+   "moment": "soir",
+   "emp": "bout capex centers data depuis enfin novembre personne pointe ralentissement répète voir",
+   "texte": "Le ralentissement du capex sur les data centers pointe enfin le bout de son nez. Je le répète depuis novembre, personne ne voulait voir le mur.",
+   "angle": "point de vue"
+  },
+  {
+   "date": "2026-12-07",
+   "moment": "soir",
+   "emp": "auteur commentaires indispensable kindle vraiment",
+   "texte": "Des commentaires d'auteur sur Kindle. Vraiment indispensable.",
+   "angle": "remarque cynique"
   }
  ],
  "compteurs": {
-  "mails": 158,
-  "tweets": 535,
+  "mails": 159,
+  "tweets": 539,
   "jours": 84
  },
- "maj": "2026-12-07 00:32"
+ "maj": "2026-12-07 21:03"
 }
