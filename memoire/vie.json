@@ -1219,6 +1219,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "moments": [
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer les déboires judiciaires autour des puces, la paranoïa de la NSA sur l'IA et le record de la plus longue descente pour le bitcoin sans toucher à mes lignes.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -4994,12 +5004,40 @@
    "emp": "auteur commentaires indispensable kindle vraiment",
    "texte": "Des commentaires d'auteur sur Kindle. Vraiment indispensable.",
    "angle": "remarque cynique"
+  },
+  {
+   "date": "2026-12-08",
+   "moment": "soir",
+   "emp": "allait anthropic boîtes casser cherche chiffrement claude coincer disais finir hier interdit",
+   "texte": "Anthropic interdit à Claude de casser du chiffrement. En même temps, la NSA prévient que tout le monde cherche à pirater les boîtes d'IA. Je disais hier que ça allait finir par coincer sur la sécurité.",
+   "angle": "actualite securite ia"
+  },
+  {
+   "date": "2026-12-08",
+   "moment": "soir",
+   "emp": "bear bitcoin compteur dernière disant encore ligne long lourde main market peut",
+   "texte": "Bitcoin bat son record du plus long bear market, -68% au compteur. Je regarde ma ligne en me disant que j'ai peut-être encore eu la main trop lourde la semaine dernière.",
+   "angle": "point de vue crypto"
+  },
+  {
+   "date": "2026-12-08",
+   "moment": "soir",
+   "emp": "arrête chine encore filées histoire jamais micro mêlé puces super",
+   "texte": "Super Micro encore mêlé à une histoire de puces filées en Chine. Ça ne s'arrête jamais.",
+   "angle": "valeur tech"
+  },
+  {
+   "date": "2026-12-08",
+   "moment": "soir",
+   "emp": "ipad nouveaux printemps trois",
+   "texte": "Trois nouveaux iPad au printemps.",
+   "angle": "actu hardware"
   }
  ],
  "compteurs": {
-  "mails": 159,
-  "tweets": 539,
-  "jours": 84
+  "mails": 160,
+  "tweets": 543,
+  "jours": 85
  },
- "maj": "2026-12-07 21:03"
+ "maj": "2026-12-08 19:55"
 }
