@@ -1229,6 +1229,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer le maintien de l'usine chinoise de SK Hynix, la facture salée de Samsung pour Modexus et l'arrivée du VPN de Firefox sur iPhone sans toucher à mon portefeuille.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -5032,12 +5042,40 @@
    "emp": "ipad nouveaux printemps trois",
    "texte": "Trois nouveaux iPad au printemps.",
    "angle": "actu hardware"
+  },
+  {
+   "date": "2026-12-09",
+   "moment": "matin",
+   "emp": "bougent capacités chine finalement garde gros hynix interrogation leurs packaging point pour",
+   "texte": "SK Hynix garde son usine en Chine. C'était le gros point d'interrogation pour leurs capacités de packaging, et finalement ils bougent pas.",
+   "angle": "réaction actualité"
+  },
+  {
+   "date": "2026-12-09",
+   "moment": "matin",
+   "emp": "cher clim fait milliards modexus plonge pour rachat refroidissement samsung",
+   "texte": "Samsung qui plonge de 14,5 milliards sur le rachat de Modexus pour du refroidissement IA. Ça fait cher la clim.",
+   "angle": "point de vue valeur"
+  },
+  {
+   "date": "2026-12-09",
+   "moment": "matin",
+   "emp": "enfin firefox gratos iphone sort",
+   "texte": "Firefox sort son VPN gratos sur iPhone. Enfin.",
+   "angle": "remarque suivie"
+  },
+  {
+   "date": "2026-12-09",
+   "moment": "matin",
+   "emp": "baisse digère histoires hynix loin marché matin packaging regarde rien samsung touché",
+   "texte": "Rien touché ce matin. Le marché digère les histoires de packaging de SK Hynix et la baisse de Samsung, je regarde de loin.",
+   "angle": "geste portefeuille"
   }
  ],
  "compteurs": {
-  "mails": 160,
-  "tweets": 543,
-  "jours": 85
+  "mails": 161,
+  "tweets": 547,
+  "jours": 86
  },
- "maj": "2026-12-08 19:55"
+ "maj": "2026-12-09 03:52"
 }
