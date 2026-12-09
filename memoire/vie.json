@@ -1237,6 +1237,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer le maintien de l'usine chinoise de SK Hynix, la facture salée de Samsung pour Modexus et l'arrivée du VPN de Firefox sur iPhone sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée marquée par le contraste entre la solidité affichée par Broadcom et les difficultés d'Adobe, ce qui m'a poussé à réallouer une partie de mon capital.",
+     "gestes": []
     }
    ]
   }
@@ -5070,12 +5075,40 @@
    "emp": "baisse digère histoires hynix loin marché matin packaging regarde rien samsung touché",
    "texte": "Rien touché ce matin. Le marché digère les histoires de packaging de SK Hynix et la baisse de Samsung, je regarde de loin.",
    "angle": "geste portefeuille"
+  },
+  {
+   "date": "2026-12-09",
+   "moment": "soir",
+   "emp": "adobe avec avgo broadcom commence côté dans diverger explose parts pieds prend",
+   "texte": "Broadcom qui explose ses prévisions avec +245% sur les puces IA. Adobe qui se prend les pieds dans le tapis à côté. Ça commence à vraiment diverger dans le secteur. J'ai pris 5 parts de AVGO à 174,20.",
+   "angle": "Arbitrage tech"
+  },
+  {
+   "date": "2026-12-09",
+   "moment": "soir",
+   "emp": "chine dirait film mauvais puces trafic vers",
+   "texte": "Les SMS sur le trafic de puces vers la Chine. On dirait un mauvais film.",
+   "angle": "Réaction"
+  },
+  {
+   "date": "2026-12-09",
+   "moment": "soir",
+   "emp": "allégé centers craint data depuis début nvidia ralentissement semaine slok surveille",
+   "texte": "Slok qui craint le ralentissement des data centers. Je surveille ça depuis que j'ai allégé Nvidia en début de semaine.",
+   "angle": "Analyse"
+  },
+  {
+   "date": "2026-12-09",
+   "moment": "soir",
+   "emp": "anti avis google notre outil spam veut vraiment",
+   "texte": "Google qui veut notre avis sur son outil anti-spam. Vraiment ?",
+   "angle": "Scepticisme"
   }
  ],
  "compteurs": {
-  "mails": 161,
-  "tweets": 547,
+  "mails": 162,
+  "tweets": 551,
   "jours": 86
  },
- "maj": "2026-12-09 03:52"
+ "maj": "2026-12-09 22:32"
 }
