@@ -1244,6 +1244,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-10",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée à regarder les annonces sur l'euro numérique et les prévisions optimistes d'UBS pour l'Europe sans toucher à mes positions.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -5103,12 +5113,40 @@
    "emp": "anti avis google notre outil spam veut vraiment",
    "texte": "Google qui veut notre avis sur son outil anti-spam. Vraiment ?",
    "angle": "Scepticisme"
+  },
+  {
+   "date": "2026-12-10",
+   "moment": "matin",
+   "emp": "acheter autant billet bureau direct dollars loto mineur petit",
+   "texte": "137 dollars le petit mineur de bureau. Autant acheter un billet de loto direct.",
+   "angle": "réaction produit"
+  },
+  {
+   "date": "2026-12-10",
+   "moment": "matin",
+   "emp": "2027 boursier chanson dernier déjà entendu européen nous pour promet rallye",
+   "texte": "UBS nous promet le rallye boursier européen pour 2027. Déjà entendu la chanson l'an dernier",
+   "angle": "actualité macro"
+  },
+  {
+   "date": "2026-12-10",
+   "moment": "matin",
+   "emp": "demande données euro gestion hors ligne numérique paiement personnelles pour promesses voir",
+   "texte": "L'euro numérique et ses promesses de paiement hors-ligne. Je demande à voir pour la gestion des données personnelles",
+   "angle": "point de vue"
+  },
+  {
+   "date": "2026-12-10",
+   "moment": "matin",
+   "emp": "adobe broadcom face tient",
+   "texte": "Broadcom tient bon face à Adobe",
+   "angle": "valeur suivie"
   }
  ],
  "compteurs": {
-  "mails": 162,
-  "tweets": 551,
-  "jours": 86
+  "mails": 163,
+  "tweets": 555,
+  "jours": 87
  },
- "maj": "2026-12-09 22:32"
+ "maj": "2026-12-10 08:04"
 }
