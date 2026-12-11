@@ -1262,6 +1262,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer les retombées du piratage de Woolworths et les blocages de Meta sur WhatsApp sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer la chute prolongée du bitcoin, les manœuvres autour des obligations et les mouvements des agents IA sans toucher à mes principales lignes.",
+     "gestes": []
     }
    ]
   }
@@ -5179,12 +5184,40 @@
    "emp": "beaucoup cyber davies fait grands haut histoire kirsten menace mots niveau patchs",
    "texte": "Je regardais l'histoire de Kirsten Davies sur le niveau de menace cyber le plus haut de l'histoire. Ça fait beaucoup de grands mots pour des patchs qui sortent toujours trop tard. Je touche à rien.",
    "angle": "remarque suivi"
+  },
+  {
+   "date": "2026-12-11",
+   "moment": "matin",
+   "emp": "caractères moins voilà",
+   "texte": "Moins de 60 caractères ? Voilà.",
+   "angle": "Format court"
+  },
+  {
+   "date": "2026-12-11",
+   "moment": "matin",
+   "emp": "allait asie avais billet bitcoin cette continue encore financement finir histoire lest",
+   "texte": "Bitcoin qui continue de lâcher du lest pendant que l'Asie stresse sur le financement des modèles. Je l'avais dit mardi, cette histoire de liquidités allait finir par peser. J'ai remis un petit billet sur mon wallet, tant pis si ça pique encore",
+   "angle": "Réaction crypto"
+  },
+  {
+   "date": "2026-12-11",
+   "moment": "matin",
+   "emp": "enfin loin passe plus prochain projet quantique regarde testnet trimestre zcash",
+   "texte": "Zcash passe en testnet quantique. Enfin un projet qui regarde un peu plus loin que le trimestre prochain",
+   "angle": "Point de vue valeur"
+  },
+  {
+   "date": "2026-12-11",
+   "moment": "matin",
+   "emp": "blackrock excitantes obligations super trouve",
+   "texte": "BlackRock trouve les obligations super excitantes. Bon.",
+   "angle": "Remarque cynique"
   }
  ],
  "compteurs": {
-  "mails": 164,
-  "tweets": 559,
+  "mails": 165,
+  "tweets": 563,
   "jours": 88
  },
- "maj": "2026-12-11 00:18"
+ "maj": "2026-12-11 09:38"
 }
