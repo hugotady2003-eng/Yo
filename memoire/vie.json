@@ -1269,6 +1269,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer le passage de Discord à Rust, les difficultés du capital-risque crypto face à l'IA et les projets nucléaires texans sans toucher à mon portefeuille.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -5212,12 +5222,40 @@
    "emp": "blackrock excitantes obligations super trouve",
    "texte": "BlackRock trouve les obligations super excitantes. Bon.",
    "angle": "Remarque cynique"
+  },
+  {
+   "date": "2026-12-12",
+   "moment": "matin",
+   "emp": "application avais bonne cette discord electron enfin nouvelle oublié point quel ramait",
+   "texte": "Discord en Rust. J'avais oublié à quel point cette application ramait sur Electron. Enfin une bonne nouvelle.",
+   "angle": "réaction actualité"
+  },
+  {
+   "date": "2026-12-12",
+   "moment": "matin",
+   "emp": "années argent avais capital cher cramé crypto dedans dernières deux face logique",
+   "texte": "Le capital-risque crypto prend cher face à l'IA. Logique, vu l'argent qu'on a cramé là-dedans ces deux dernières années. Je l'avais dit en novembre.",
+   "angle": "point de vue valeur"
+  },
+  {
+   "date": "2026-12-12",
+   "moment": "matin",
+   "emp": "accepte c2pa google métadonnées pousse standard synthid",
+   "texte": "SynthID accepte les métadonnées C2PA. Google pousse son standard.",
+   "angle": "remarque suivi"
+  },
+  {
+   "date": "2026-12-12",
+   "moment": "matin",
+   "emp": "massif nucléaires projets regarde texas",
+   "texte": "Je regarde les projets nucléaires au Texas. C'est massif.",
+   "angle": "geste portefeuille"
   }
  ],
  "compteurs": {
-  "mails": 165,
-  "tweets": 563,
-  "jours": 88
+  "mails": 166,
+  "tweets": 567,
+  "jours": 89
  },
- "maj": "2026-12-11 09:38"
+ "maj": "2026-12-12 00:49"
 }
