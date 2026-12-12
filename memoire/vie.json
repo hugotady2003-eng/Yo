@@ -1282,6 +1282,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer les fuites de données chez AXA, les paris énergétiques de l'Europe et les rapports de la BCE sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer les excuses de Pioneer Works, la hausse des plaintes contre les drones et le coût des réparations Apple sans toucher à mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -5276,12 +5281,33 @@
    "emp": "depuis encore euro mois numérique rapport rond tourne",
    "texte": "Encore un rapport de la BCE sur l'euro numérique. Ça tourne en rond depuis des mois.",
    "angle": "remarque suivi long"
+  },
+  {
+   "date": "2026-12-12",
+   "moment": "soir",
+   "emp": "excuse palantir pioneer platement pour ridicule soirée works",
+   "texte": "Pioneer Works qui s'excuse platement pour la soirée Palantir. Ridicule.",
+   "angle": "réaction actualité"
+  },
+  {
+   "date": "2026-12-12",
+   "moment": "soir",
+   "emp": "avais avec commence dans drones livraison nuisances plaintes pour quartiers râler résidentiels",
+   "texte": "Les plaintes pour nuisances sonores avec les drones de livraison qui triplent. Ça commence à râler sec dans les quartiers résidentiels et je l'avais dit.",
+   "angle": "valeur de fond"
+  },
+  {
+   "date": "2026-12-12",
+   "moment": "soir",
+   "emp": "autant batterie changer dire garantie garder hors longtemps macbook machines plus possible",
+   "texte": "Regardé le prix pour changer une batterie de MacBook Pro hors garantie. Autant dire qu'on va garder nos vieilles machines le plus longtemps possible.",
+   "angle": "geste portefeuille"
   }
  ],
  "compteurs": {
-  "mails": 167,
-  "tweets": 570,
+  "mails": 168,
+  "tweets": 573,
   "jours": 89
  },
- "maj": "2026-12-12 09:55"
+ "maj": "2026-12-12 23:35"
 }
