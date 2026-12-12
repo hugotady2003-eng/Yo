@@ -1277,6 +1277,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer le passage de Discord à Rust, les difficultés du capital-risque crypto face à l'IA et les projets nucléaires texans sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer les fuites de données chez AXA, les paris énergétiques de l'Europe et les rapports de la BCE sans toucher à mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -5250,12 +5255,33 @@
    "emp": "massif nucléaires projets regarde texas",
    "texte": "Je regarde les projets nucléaires au Texas. C'est massif.",
    "angle": "geste portefeuille"
+  },
+  {
+   "date": "2026-12-12",
+   "moment": "matin",
+   "emp": "année beaucoup calme commence données faire fait garde hong kong macao mais",
+   "texte": "AXA qui se fait piquer des données à Hong Kong et Macao ce matin. Bon. Je garde mon calme, mais ça commence à faire beaucoup pour la sécurité de nos données en fin d'année.",
+   "angle": "réaction actualité"
+  },
+  {
+   "date": "2026-12-12",
+   "moment": "matin",
+   "emp": "autre avec centers data déjà europe faire goulet jour locale mise nucléaires",
+   "texte": "L'Europe mise tout sur les startups d'énergie locale pour faire tourner ses data centers IA. J'en parlais déjà l'autre jour avec les projets nucléaires texans, la question énergétique reste le vrai goulet d'étranglement.",
+   "angle": "point de vue"
+  },
+  {
+   "date": "2026-12-12",
+   "moment": "matin",
+   "emp": "depuis encore euro mois numérique rapport rond tourne",
+   "texte": "Encore un rapport de la BCE sur l'euro numérique. Ça tourne en rond depuis des mois.",
+   "angle": "remarque suivi long"
   }
  ],
  "compteurs": {
-  "mails": 166,
-  "tweets": 567,
+  "mails": 167,
+  "tweets": 570,
   "jours": 89
  },
- "maj": "2026-12-12 00:49"
+ "maj": "2026-12-12 09:55"
 }
