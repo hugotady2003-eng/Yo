@@ -1289,6 +1289,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "moments": [
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer les rencontres politiques autour de l'IA et les rumeurs sur Apple sans toucher à mon portefeuille.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -5302,12 +5312,33 @@
    "emp": "autant batterie changer dire garantie garder hors longtemps macbook machines plus possible",
    "texte": "Regardé le prix pour changer une batterie de MacBook Pro hors garantie. Autant dire qu'on va garder nos vieilles machines le plus longtemps possible.",
    "angle": "geste portefeuille"
+  },
+  {
+   "date": "2026-12-13",
+   "moment": "soir",
+   "emp": "albanese anthony après australiennes avec boîtes classique comptent cyberattaques dîne leurs morts",
+   "texte": "Anthony Albanese qui dîne avec les patrons de l'IA pendant que les boîtes australiennes comptent leurs morts après les cyberattaques. Classique.",
+   "angle": "actualité politique tech"
+  },
+  {
+   "date": "2026-12-13",
+   "moment": "soir",
+   "emp": "apple connectées faut iphone lunettes passe porter pour prochain remplacer tour",
+   "texte": "Des lunettes connectées Apple l'an prochain. S'il faut porter ça pour remplacer l'iPhone, je passe mon tour.",
+   "angle": "avis valeur"
+  },
+  {
+   "date": "2026-12-13",
+   "moment": "soir",
+   "emp": "amazon comment engadget explique panne vérifier",
+   "texte": "Engadget qui t'explique comment vérifier si Amazon est en panne. On en est là.",
+   "angle": "remarque cynique"
   }
  ],
  "compteurs": {
-  "mails": 168,
-  "tweets": 573,
-  "jours": 89
+  "mails": 169,
+  "tweets": 576,
+  "jours": 90
  },
- "maj": "2026-12-12 23:35"
+ "maj": "2026-12-13 23:04"
 }
