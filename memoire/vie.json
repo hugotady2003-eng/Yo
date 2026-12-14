@@ -1299,6 +1299,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée à observer les pannes de Meta et les signes de faiblesse chez Nvidia sans toucher à mes positions.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -5333,12 +5343,26 @@
    "emp": "amazon comment engadget explique panne vérifier",
    "texte": "Engadget qui t'explique comment vérifier si Amazon est en panne. On en est là.",
    "angle": "remarque cynique"
+  },
+  {
+   "date": "2026-12-14",
+   "moment": "matin",
+   "emp": "actuel allège après assez marge news nvidia plus portefeuille positions pour risques",
+   "texte": "J'allège mes positions sur les valeurs tech les plus volatiles après la news sur Nvidia. Trop de risques, pas assez de marge de sécurité pour mon portefeuille actuel.",
+   "angle": "Arbitrage portefeuille"
+  },
+  {
+   "date": "2026-12-14",
+   "moment": "matin",
+   "emp": "après assure attraper avoir bitcoin couteaux descente essayer fait fini mais nous",
+   "texte": "On nous assure que le Bitcoin a fini sa purge, mais je reste à l'écart. Je me suis fait avoir trop souvent à essayer d'attraper les couteaux qui tombent après une telle descente.",
+   "angle": "Psychologie investissement"
   }
  ],
  "compteurs": {
-  "mails": 169,
-  "tweets": 576,
-  "jours": 90
+  "mails": 170,
+  "tweets": 578,
+  "jours": 91
  },
- "maj": "2026-12-13 23:04"
+ "maj": "2026-12-14 08:09"
 }
