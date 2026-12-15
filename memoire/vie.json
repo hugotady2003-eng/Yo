@@ -1309,6 +1309,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer l'assurance tous risques d'Oracle pour son cloud et les manœuvres réglementaires australiennes sans toucher au reste.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -5357,12 +5367,40 @@
    "emp": "après assure attraper avoir bitcoin couteaux descente essayer fait fini mais nous",
    "texte": "On nous assure que le Bitcoin a fini sa purge, mais je reste à l'écart. Je me suis fait avoir trop souvent à essayer d'attraper les couteaux qui tombent après une telle descente.",
    "angle": "Psychologie investissement"
+  },
+  {
+   "date": "2026-12-15",
+   "moment": "matin",
+   "emp": "2030 abandonnés cloud dans fait fully funded jusqu louche mais microsoft minute",
+   "texte": "Oracle « fully funded » jusqu'en 2030 pour son cloud. Ça fait rire les ours, mais quand ils racontent qu'ils ont refourgué les GPU abandonnés par Microsoft dans la minute... Bon. J'ai repris une louche.",
+   "angle": "gestion de portefeuille"
+  },
+  {
+   "date": "2026-12-15",
+   "moment": "matin",
+   "emp": "abonnements achat personnes pour sérieusement",
+   "texte": "iOS 27.3 et l'achat d'abonnements pour 100 personnes. Sérieusement ?",
+   "angle": "réaction produit"
+  },
+  {
+   "date": "2026-12-15",
+   "moment": "matin",
+   "emp": "australie avec crypto cyber drôle défense dégomme grand openai pays pendant pour",
+   "texte": "OpenAI qui signe avec l'Australie pour la défense cyber pendant que le pays dégomme les ATM crypto. Drôle de grand écart.",
+   "angle": "actualité géopolitique"
+  },
+  {
+   "date": "2026-12-15",
+   "moment": "matin",
+   "emp": "marchés prédiction rouste",
+   "texte": "La rouste sur les marchés de prédiction aux US.",
+   "angle": "remarque brève"
   }
  ],
  "compteurs": {
-  "mails": 170,
-  "tweets": 578,
-  "jours": 91
+  "mails": 171,
+  "tweets": 582,
+  "jours": 92
  },
- "maj": "2026-12-14 08:09"
+ "maj": "2026-12-15 03:27"
 }
