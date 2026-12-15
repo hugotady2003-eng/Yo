@@ -1317,6 +1317,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer l'assurance tous risques d'Oracle pour son cloud et les manœuvres réglementaires australiennes sans toucher au reste.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée rythmée par l'actualité Apple et les soubresauts du matériel, sans que je ne ressente le besoin de modifier mes positions actuelles.",
+     "gestes": []
     }
    ]
   }
@@ -5395,12 +5400,33 @@
    "emp": "marchés prédiction rouste",
    "texte": "La rouste sur les marchés de prédiction aux US.",
    "angle": "remarque brève"
+  },
+  {
+   "date": "2026-12-15",
+   "moment": "soir",
+   "emp": "compenser délais désespoir industriel jumeaux mais mise numériques nvidia pari plein pour",
+   "texte": "Rapidus qui mise sur les jumeaux numériques Nvidia pour compenser ses retards sur le 2nm. Ça sent le désespoir industriel à plein nez, mais si ça sauve les délais, c'est un sacré pari technologique.",
+   "angle": "Analyse industrielle"
+  },
+  {
+   "date": "2026-12-15",
+   "moment": "soir",
+   "emp": "alors apple essayait fenêtre finir hackintosh lenovo macos ressortir revient thinkpad vais",
+   "texte": "MacOS 27 sur un Lenovo ? Si Hackintosh revient par la fenêtre alors qu'Apple essayait de la verrouiller, je vais finir par ressortir mon vieux ThinkPad.",
+   "angle": "Réaction hardware"
+  },
+  {
+   "date": "2026-12-15",
+   "moment": "soir",
+   "emp": "345m bien cotation dirait euphorie facile finie kraken lâche spac",
+   "texte": "Kraken lâche son SPAC à 345M$. On dirait que l'euphorie de la cotation facile est bien finie.",
+   "angle": "Opinion crypto"
   }
  ],
  "compteurs": {
-  "mails": 171,
-  "tweets": 582,
+  "mails": 172,
+  "tweets": 585,
   "jours": 92
  },
- "maj": "2026-12-15 03:27"
+ "maj": "2026-12-15 14:27"
 }
