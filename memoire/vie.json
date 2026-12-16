@@ -1344,6 +1344,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée à observer les excès de la logistique high-tech et les ajustements de logiciels que j'attendais, tout en gardant mes positions intactes.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -5518,12 +5528,33 @@
    "emp": "avec devient défense fonds ignoré luckey mélange palmer pour signe taïwanais technologie",
    "texte": "Et voilà, Palmer Luckey qui signe avec un fonds taïwanais. Le mélange défense et technologie devient vraiment trop visible pour être ignoré.",
    "angle": "Géopolitique tech"
+  },
+  {
+   "date": "2026-12-17",
+   "moment": "matin",
+   "emp": "avec dans dollars grand importe intérieur millions nvidia pourtant puces quoi remorques",
+   "texte": "Des remorques volées avec 200 millions de dollars de puces Nvidia à l'intérieur. C'est du grand n'importe quoi. On n'est pas dans GTA, pourtant.",
+   "angle": "Nvidia vol"
+  },
+  {
+   "date": "2026-12-17",
+   "moment": "matin",
+   "emp": "adobe commençais dans désactiver enfin générative laisse options partout photoshop pouvoir proprement",
+   "texte": "Enfin. Adobe laisse désactiver l'IA générative dans Photoshop. Je commençais à saturer de voir ces options partout sans pouvoir les virer proprement.",
+   "angle": "Adobe IA"
+  },
+  {
+   "date": "2026-12-17",
+   "moment": "matin",
+   "emp": "capital change fintech juste lève main milliard mort ribbit secteur",
+   "texte": "Ribbit Capital qui lève 1,5 milliard. Le secteur fintech n'est pas mort, il change juste de main.",
+   "angle": "VC Fintech"
   }
  ],
  "compteurs": {
-  "mails": 175,
-  "tweets": 596,
-  "jours": 93
+  "mails": 176,
+  "tweets": 599,
+  "jours": 94
  },
- "maj": "2026-12-16 18:28"
+ "maj": "2026-12-17 00:30"
 }
