@@ -1324,6 +1324,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer les fonds indiens et les corrections de valorisation au Japon sans toucher à mon portefeuille.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -5421,12 +5431,40 @@
    "emp": "345m bien cotation dirait euphorie facile finie kraken lâche spac",
    "texte": "Kraken lâche son SPAC à 345M$. On dirait que l'euphorie de la cotation facile est bien finie.",
    "angle": "Opinion crypto"
+  },
+  {
+   "date": "2026-12-16",
+   "moment": "matin",
+   "emp": "anciens inde lèvent millions pour sequoia traîne trois",
+   "texte": "Trois anciens de Sequoia qui lèvent 335 millions pour l'Inde. Ça ne traîne pas.",
+   "angle": "actualite"
+  },
+  {
+   "date": "2026-12-16",
+   "moment": "matin",
+   "emp": "allaient avais boîte cause dernier faire japonaise mardi prend réajustements valo",
+   "texte": "La boîte japonaise qui se prend -80% sur sa valo à cause de l'IA. Je l'avais dit mardi dernier, ces réajustements allaient faire mal.",
+   "angle": "valeur"
+  },
+  {
+   "date": "2026-12-16",
+   "moment": "matin",
+   "emp": "laisse lignes matin passer touché",
+   "texte": "Pas touché à mes lignes ce matin. Je laisse passer.",
+   "angle": "portefeuille"
+  },
+  {
+   "date": "2026-12-16",
+   "moment": "matin",
+   "emp": "aura avec discute huang jensen tout trump vraiment",
+   "texte": "Trump qui discute de Jensen Huang avec Xi. On aura vraiment tout vu.",
+   "angle": "veille"
   }
  ],
  "compteurs": {
-  "mails": 172,
-  "tweets": 585,
-  "jours": 92
+  "mails": 173,
+  "tweets": 589,
+  "jours": 93
  },
- "maj": "2026-12-15 14:27"
+ "maj": "2026-12-16 03:31"
 }
