@@ -1332,6 +1332,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer les fonds indiens et les corrections de valorisation au Japon sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer les coupes chez Vanta, les louanges politiques autour de Nvidia et les peurs quantiques sur le bitcoin sans toucher à mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -5459,12 +5464,40 @@
    "emp": "aura avec discute huang jensen tout trump vraiment",
    "texte": "Trump qui discute de Jensen Huang avec Xi. On aura vraiment tout vu.",
    "angle": "veille"
+  },
+  {
+   "date": "2026-12-16",
+   "moment": "matin",
+   "emp": "beaucoup boîtes commence coupe effectifs faire lente lourde pour sécu trop vanta",
+   "texte": "Vanta coupe 16 % de ses effectifs. Trop lourde, trop lente. Ça commence à faire beaucoup pour les boîtes de sécu.",
+   "angle": "licenciement tech"
+  },
+  {
+   "date": "2026-12-16",
+   "moment": "matin",
+   "emp": "comme connu génie huang marchés plus qualifie réveil subtil trump",
+   "texte": "Trump qui qualifie Huang de génie. On a connu plus subtil comme réveil sur les marchés.",
+   "angle": "actualité puces"
+  },
+  {
+   "date": "2026-12-16",
+   "moment": "matin",
+   "emp": "biontech boîte contrôle neuf nouvelle rien soleil sous verrouiller veut",
+   "texte": "BioNTech qui veut verrouiller le contrôle de sa nouvelle boîte. Rien de neuf sous le soleil.",
+   "angle": "gouvernance biotech"
+  },
+  {
+   "date": "2026-12-16",
+   "moment": "matin",
+   "emp": "bitcoin encore marronnier pether quantique remis risque table",
+   "texte": "Le risque quantique sur le bitcoin remis sur la table par Pether. Encore un marronnier.",
+   "angle": "crypto quantique"
   }
  ],
  "compteurs": {
-  "mails": 173,
-  "tweets": 589,
+  "mails": 174,
+  "tweets": 593,
   "jours": 93
  },
- "maj": "2026-12-16 03:31"
+ "maj": "2026-12-16 09:08"
 }
