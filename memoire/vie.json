@@ -1337,6 +1337,11 @@
      "moment": "matin",
      "resume": "Une matinée passée à observer les coupes chez Vanta, les louanges politiques autour de Nvidia et les peurs quantiques sur le bitcoin sans toucher à mon portefeuille.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée concentrée sur les nouveaux enjeux énergétiques de Google et la méfiance croissante envers l'intégration forcée de l'IA dans les outils de création.",
+     "gestes": []
     }
    ]
   }
@@ -5492,12 +5497,33 @@
    "emp": "bitcoin encore marronnier pether quantique remis risque table",
    "texte": "Le risque quantique sur le bitcoin remis sur la table par Pether. Encore un marronnier.",
    "angle": "crypto quantique"
+  },
+  {
+   "date": "2026-12-16",
+   "moment": "soir",
+   "emp": "alphabet amortir centers commence comment dans data dollars energy fervo google géothermique",
+   "texte": "4,8 milliards de dollars de prêt du DOE pour Fervo Energy et Google. Le géothermique commence à peser lourd dans le mix énergétique des data centers. Je surveille de près comment Alphabet va amortir ça sur le long terme.",
+   "angle": "Investissement géothermique"
+  },
+  {
+   "date": "2026-12-16",
+   "moment": "soir",
+   "emp": "adobe ajoute avec créatifs deviennent distances garde improvisation killswitch maîtrise outils plus",
+   "texte": "Adobe qui ajoute un 'killswitch' à son IA. Ça prouve surtout que les outils créatifs deviennent une usine à gaz où l'utilisateur ne maîtrise plus rien. Je garde mes distances avec le titre, ça sent l'improvisation.",
+   "angle": "Analyse Adobe"
+  },
+  {
+   "date": "2026-12-16",
+   "moment": "soir",
+   "emp": "avec devient défense fonds ignoré luckey mélange palmer pour signe taïwanais technologie",
+   "texte": "Et voilà, Palmer Luckey qui signe avec un fonds taïwanais. Le mélange défense et technologie devient vraiment trop visible pour être ignoré.",
+   "angle": "Géopolitique tech"
   }
  ],
  "compteurs": {
-  "mails": 174,
-  "tweets": 593,
+  "mails": 175,
+  "tweets": 596,
   "jours": 93
  },
- "maj": "2026-12-16 09:08"
+ "maj": "2026-12-16 18:28"
 }
