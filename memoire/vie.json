@@ -1352,6 +1352,11 @@
      "moment": "matin",
      "resume": "Une matinée à observer les excès de la logistique high-tech et les ajustements de logiciels que j'attendais, tout en gardant mes positions intactes.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée marquée par les déboires juridiques de TikTok et les doutes persistants sur la chaîne d'approvisionnement d'Apple.",
+     "gestes": []
     }
    ]
   }
@@ -5549,12 +5554,33 @@
    "emp": "capital change fintech juste lève main milliard mort ribbit secteur",
    "texte": "Ribbit Capital qui lève 1,5 milliard. Le secteur fintech n'est pas mort, il change juste de main.",
    "angle": "VC Fintech"
+  },
+  {
+   "date": "2026-12-17",
+   "moment": "soir",
+   "emp": "alerte apple autre chine dans foxconn fragilise franchement histoire impliqué mais nvidia",
+   "texte": "Foxconn dans le scandale des puces Nvidia en Chine. Franchement, ça ne m'étonne pas, mais voir Apple impliqué par ricochet, c'est une autre histoire. Je surveille si ça fragilise le titre, j'ai une petite alerte sur les 225 $.",
+   "angle": "Analyse Apple"
+  },
+  {
+   "date": "2026-12-17",
+   "moment": "soir",
+   "emp": "amende deux faisaient finit fort loin milliards mordre pour régulation réseaux sociaux",
+   "texte": "Deux milliards d'amende pour TikTok. La régulation finit par mordre, et très fort. On est loin de l'époque où les réseaux sociaux faisaient ce qu'ils voulaient.",
+   "angle": "Régulation tech"
+  },
+  {
+   "date": "2026-12-17",
+   "moment": "soir",
+   "emp": "cache devaient enfin face fait intel leur mois muscler réveillent",
+   "texte": "Intel et son cache L3 de 144 Mo. Ils se réveillent enfin. Ça fait des mois que je dis qu'ils devaient muscler leur jeu face à AMD.",
+   "angle": "Hardware"
   }
  ],
  "compteurs": {
-  "mails": 176,
-  "tweets": 599,
+  "mails": 177,
+  "tweets": 602,
   "jours": 94
  },
- "maj": "2026-12-17 00:30"
+ "maj": "2026-12-17 14:37"
 }
