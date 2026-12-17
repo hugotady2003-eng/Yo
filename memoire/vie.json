@@ -1357,6 +1357,11 @@
      "moment": "soir",
      "resume": "Une journée marquée par les déboires juridiques de TikTok et les doutes persistants sur la chaîne d'approvisionnement d'Apple.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer la rechute des prévisions de Micron et le retour des flux sur le Nasdaq sans toucher à mon portefeuille.",
+     "gestes": []
     }
    ]
   }
@@ -5575,12 +5580,40 @@
    "emp": "cache devaient enfin face fait intel leur mois muscler réveillent",
    "texte": "Intel et son cache L3 de 144 Mo. Ils se réveillent enfin. Ça fait des mois que je dis qu'ils devaient muscler leur jeu face à AMD.",
    "angle": "Hardware"
+  },
+  {
+   "date": "2026-12-17",
+   "moment": "soir",
+   "emp": "allait arriver avais dernière finir flux nasdaq plein repart revoir semaine voilà",
+   "texte": "Le Nasdaq repart plein pot sur l'IA. J'avais dit la semaine dernière qu'on allait finir par revoir les flux arriver, bon bah voilà.",
+   "angle": "réaction actualité"
+  },
+  {
+   "date": "2026-12-17",
+   "moment": "soir",
+   "emp": "derniers déçoit micron mois prévisible truc vitesse était",
+   "texte": "Micron déçoit. C'était prévisible vu la vitesse du truc ces derniers mois.",
+   "angle": "point de vue valeur"
+  },
+  {
+   "date": "2026-12-17",
+   "moment": "soir",
+   "emp": "blanchiment bloc histoire lâche milliard pour presque propre régler",
+   "texte": "Bloc lâche presque 1 milliard pour régler l'histoire de blanchiment. Propre.",
+   "angle": "remarque suivi"
+  },
+  {
+   "date": "2026-12-17",
+   "moment": "soir",
+   "emp": "android bêta déjà",
+   "texte": "Android 18 déjà en bêta 2.",
+   "angle": "techno brute"
   }
  ],
  "compteurs": {
-  "mails": 177,
-  "tweets": 602,
+  "mails": 178,
+  "tweets": 606,
   "jours": 94
  },
- "maj": "2026-12-17 14:37"
+ "maj": "2026-12-17 22:27"
 }
