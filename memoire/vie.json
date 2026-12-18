@@ -1364,6 +1364,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "moments": [
+    {
+     "moment": "soir",
+     "resume": "Une journée passée à observer les milliards de Micron dans la Rust Belt et les éternelles promesses des pliables, tout en ajustant légèrement une ligne.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -5608,12 +5618,40 @@
    "emp": "android bêta déjà",
    "texte": "Android 18 déjà en bêta 2.",
    "angle": "techno brute"
+  },
+  {
+   "date": "2026-12-18",
+   "moment": "soir",
+   "emp": "balance belt bien bière cash change chocolat dans dossier micron milliards puces",
+   "texte": "Micron balance 100 milliards sur une usine de puces IA dans la Rust Belt. Ça change de la bière et du chocolat. J'ai remis un peu de cash sur le dossier, on verra bien.",
+   "angle": "gestion portefeuille"
+  },
+  {
+   "date": "2026-12-18",
+   "moment": "soir",
+   "emp": "déconnectées enfin fondamentaux graphiques ives regarde tech trouve valeurs",
+   "texte": "Dan Ives trouve les valeurs tech déconnectées des fondamentaux. Enfin un qui regarde les graphiques.",
+   "angle": "avis actualité"
+  },
+  {
+   "date": "2026-12-18",
+   "moment": "soir",
+   "emp": "apple apps demandé encore personne quatre watch",
+   "texte": "Encore quatre apps IA sur l'Apple Watch. Personne n'a demandé ça.",
+   "angle": "humeur tech"
+  },
+  {
+   "date": "2026-12-18",
+   "moment": "soir",
+   "emp": "2026 attends enfin grand pliable public toujours utilité voir",
+   "texte": "Le pliable est enfin grand public en 2026. J'attends toujours de voir l'utilité.",
+   "angle": "tendance longue"
   }
  ],
  "compteurs": {
-  "mails": 178,
-  "tweets": 606,
-  "jours": 94
+  "mails": 179,
+  "tweets": 610,
+  "jours": 95
  },
- "maj": "2026-12-17 22:27"
+ "maj": "2026-12-18 14:10"
 }
