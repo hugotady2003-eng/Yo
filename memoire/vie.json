@@ -1372,6 +1372,11 @@
      "moment": "soir",
      "resume": "Une journée passée à observer les milliards de Micron dans la Rust Belt et les éternelles promesses des pliables, tout en ajustant légèrement une ligne.",
      "gestes": []
+    },
+    {
+     "moment": "soir",
+     "resume": "Une journée marquée par la surperformance insolente de Micron qui m'a poussé à enfin prendre une position.",
+     "gestes": []
     }
    ]
   }
@@ -5646,12 +5651,40 @@
    "emp": "2026 attends enfin grand pliable public toujours utilité voir",
    "texte": "Le pliable est enfin grand public en 2026. J'attends toujours de voir l'utilité.",
    "angle": "tendance longue"
+  },
+  {
+   "date": "2026-12-18",
+   "moment": "soir",
+   "emp": "aujourd avoir bougé brute encore fort hier marge micron paie plus voulais",
+   "texte": "Micron et ses 86,7 % de marge brute. Je m'en voulais de ne pas avoir bougé hier, je le paie encore plus fort aujourd'hui",
+   "angle": "valeur"
+  },
+  {
+   "date": "2026-12-18",
+   "moment": "soir",
+   "emp": "parts pris verra",
+   "texte": "J'ai pris 5 parts de MU à 118,50 $. On verra",
+   "angle": "portefeuille"
+  },
+  {
+   "date": "2026-12-18",
+   "moment": "soir",
+   "emp": "bitcoin centers data mineurs prévisible taxe texas était",
+   "texte": "Le Texas taxe les mineurs de Bitcoin et les data centers IA. C'était prévisible",
+   "angle": "actualite"
+  },
+  {
+   "date": "2026-12-18",
+   "moment": "soir",
+   "emp": "department encore panne state",
+   "texte": "Encore une panne au State Department",
+   "angle": "suivi"
   }
  ],
  "compteurs": {
-  "mails": 179,
-  "tweets": 610,
+  "mails": 180,
+  "tweets": 614,
   "jours": 95
  },
- "maj": "2026-12-18 14:10"
+ "maj": "2026-12-18 22:17"
 }
