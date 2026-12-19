@@ -1379,6 +1379,16 @@
      "gestes": []
     }
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "moments": [
+    {
+     "moment": "matin",
+     "resume": "Une matinée passée à observer les délires immobiliers de l'IA et les avertissements chinois sans toucher à mon portefeuille.",
+     "gestes": []
+    }
+   ]
   }
  ],
  "tweets_envoyes": [
@@ -5679,12 +5689,40 @@
    "emp": "department encore panne state",
    "texte": "Encore une panne au State Department",
    "angle": "suivi"
+  },
+  {
+   "date": "2026-12-19",
+   "moment": "matin",
+   "emp": "batteries comestibles gastriques sucs",
+   "texte": "Des batteries comestibles aux sucs gastriques.",
+   "angle": "Activité insolite labo"
+  },
+  {
+   "date": "2026-12-19",
+   "moment": "matin",
+   "emp": "atteint autre avec centers data délire immobilier microsoft mini niveau stockage transformer",
+   "texte": "Transformer des box de stockage en mini data centers avec Microsoft. Le délire immobilier de l'IA atteint un autre niveau.",
+   "angle": "Immobilier et IA"
+  },
+  {
+   "date": "2026-12-19",
+   "moment": "matin",
+   "emp": "chine contre depuis fermes garde heures pendant quatre régulée serveurs temps tournent",
+   "texte": "Wang met en garde contre l'IA non régulée depuis la Chine. Pendant ce temps-là, les fermes de serveurs tournent vingt-quatre heures sur vingt-quatre.",
+   "angle": "Régulation Chine"
+  },
+  {
+   "date": "2026-12-19",
+   "moment": "matin",
+   "emp": "cartes enfin graphiques nouveaux nvidia outils ouverture physx pour regardais spécifications terrain",
+   "texte": "Je regardais les spécifications des nouveaux outils PhysX pour cartes graphiques non-Nvidia. Enfin une ouverture sur ce terrain-là.",
+   "angle": "Matériel graphique"
   }
  ],
  "compteurs": {
-  "mails": 180,
-  "tweets": 614,
-  "jours": 95
+  "mails": 181,
+  "tweets": 618,
+  "jours": 96
  },
- "maj": "2026-12-18 22:17"
+ "maj": "2026-12-19 13:38"
 }
